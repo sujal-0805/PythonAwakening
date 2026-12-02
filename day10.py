@@ -19,7 +19,7 @@ def class_average(students):
         total += s["marks"]
     average = total/len(students)
     return average
-avg = class_average(students)
+average = class_average(students)
 def above_average(students):
     picked = []
     for s in students:
@@ -27,5 +27,5 @@ def above_average(students):
             picked.append(s["name"])
     return picked
 
-print(avg)
+print(average)
 print(above_average(students))
